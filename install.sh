@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 #
 # 交易纪律教练 Skill 安装脚本
-# https://github.com/<your-name>/trading-discipline-coach
+# https://github.com/realnaka/trading-discipline-coach
 #
 set -euo pipefail
 
